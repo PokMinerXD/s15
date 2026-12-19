@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gozdni oddelek – Kontakt</title>
+  <meta name="description" content="Kontaktirajte Gozdni oddelek iz Slovenj Gradca z obrazcem.">
+  <link rel="stylesheet" href="slog.css">
+</head>
+<body>
+  <header class="glava">
+    <div class="okvir">
+      <a class="logo" href="index.html">Gozdni oddelek</a>
+      <nav class="meni">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="preference.html">Preference</a>
+        <a class="trenutna" href="kontakt.html">Kontakt</a>
+      </nav>
+    </div>
+  </header>
+  <main class="vsebina">
+    <div class="okvir">
+      <h1>Kontakt</h1>
+      <p>Pišite nam in odgovorili vam bomo čim prej.</p>
+      <form class="obrazec" action="mailto:info@gozdni-oddelek.si" method="post" enctype="text/plain">
+        <label for="ime">Ime</label>
+        <input type="text" id="ime" name="ime" required>
+
+        <label for="eposta">E-pošta</label>
+        <input type="email" id="eposta" name="eposta" required>
+
+        <label for="sporocilo">Sporočilo</label>
+        <textarea id="sporocilo" name="sporocilo" rows="5"></textarea>
+
+        <button class="gumb" type="submit">Pošlji</button>
+      </form>
+    </div>
+  </main>
+  <footer class="noga">
+    <div class="okvir">
+      <p>2026 Gozdni oddelek, Slovenj Gradec · Blaž Škof</p>
+    </div>
+  </footer>
+</body>
+</html>
