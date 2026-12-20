@@ -1,119 +1,178 @@
 body {
   margin: 0;
-  font-family: Arial, sans-serif;
+  font-family: Helvetica, Arial, sans-serif;
   line-height: 1.6;
-  color: black;
-  background: white;
+  color: #111;
+  background: #fff;
 }
 .okvir {
-  max-width: 960px;
+  max-width: 1100px;
   margin: 0 auto;
   padding: 0 20px;
 }
+.obvestilo {
+  background: #dff2dc;
+  text-align: center;
+  font-size: 0.8rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 10px 20px;
+}
 .glava {
-  background: #2d5a27;
-  color: white;
-  padding: 16px 0;
+  background: #fff;
+  padding: 18px 0;
+  border-bottom: 1px solid #eee;
 }
 .glava .okvir {
   display: flex;
   flex-wrap: wrap;
-  justify-content: space-between;
   align-items: center;
-  gap: 10px;
+  justify-content: space-between;
+  gap: 12px;
 }
 .logo {
-  color: white;
-  font-size: 1.3rem;
-  font-weight: bold;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.8rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #111;
   text-decoration: none;
 }
 .meni {
   display: flex;
-  flex-wrap: wrap;
-  gap: 16px;
+  gap: 20px;
 }
 .meni a {
-  color: white;
+  color: #111;
   text-decoration: none;
-  padding: 4px 0;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  padding-bottom: 2px;
 }
 .meni a.trenutna {
-  border-bottom: 2px solid white;
-  font-weight: bold;
+  border-bottom: 1px solid #111;
+}
+.junak {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 380px;
+}
+.junak-levo {
+  background: #c9d8c0;
+}
+.junak-desno {
+  background: #f1f1ee;
+}
+.junak h1 {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  padding: 0 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 400;
+  font-size: clamp(2.4rem, 9vw, 6.5rem);
+  line-height: 1;
+  text-transform: uppercase;
+  color: #000;
+}
+.uvod {
+  background: #fdfdf2;
+  text-align: center;
+  padding: 70px 0;
+}
+.uvod small {
+  display: block;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 20px;
+}
+.uvod .naslov {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.6rem, 5vw, 3.2rem);
+  line-height: 1.2;
+  max-width: 800px;
+  margin: 0 auto 30px;
 }
 .vsebina {
-  padding: 40px 0;
+  padding: 50px 0;
+}
+.vsebina h1 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 400;
+  font-size: 2.6rem;
+  margin-top: 0;
 }
 .gumb {
   display: inline-block;
-  background: green;
-  color: white;
-  padding: 12px 24px;
-  border: none;
-  border-radius: 6px;
+  background: #111;
+  color: #fff;
+  padding: 12px 28px;
+  border: 1px solid #111;
+  border-radius: 30px;
   text-decoration: none;
-  font-size: 1rem;
+  text-transform: uppercase;
+  font-size: 0.85rem;
   cursor: pointer;
-  margin-right: 10px;
-  margin-top: 10px;
+  margin: 0 5px 10px;
 }
 .gumb:hover {
-  background: darkgreen;
+  background: #fff;
+  color: #111;
 }
 .noga {
-  background: black;
-  color: white;
-  padding: 20px 0;
+  background: #fdfdf2;
+  border-top: 1px solid #eee;
+  padding: 24px 0;
   text-align: center;
-}.izbire {
+  font-size: 0.9rem;
+}
+.izbire {
   display: flex;
   flex-direction: column;
   gap: 20px;
   margin-top: 20px;
 }
 .izbira {
-  background: #fff;
-  border: 1px solid #cdd8c8;
-  border-radius: 8px;
-  padding: 20px;
+  background: #fdfdf2;
+  border: 1px solid #e5e5d5;
+  padding: 24px;
 }
-
 .izbira h2 {
   margin-top: 0;
-  color: #2d5a27;
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 400;
 }
 .obrazec {
   max-width: 500px;
   margin-top: 20px;
 }
-
 .obrazec label {
   display: block;
   margin-top: 16px;
-  font-weight: bold;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 0.05em;
 }
-
-.obrazec input,
-.obrazec textarea {
+.obrazec input,.obrazec textarea {
   width: 100%;
   padding: 10px;
   margin-top: 6px;
   border: 1px solid #aaa;
-  border-radius: 6px;
   font-family: inherit;
   font-size: 1rem;
 }
-
 .obrazec .gumb {
-  margin-top: 20px;
+  margin: 20px 0 0;
 }
-  .meni {
-    gap: 12px;
-  }
+.junak-levo img,.junak-desno img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
 
-  .gumb {
-    display: block;
-    text-align: center;
-    margin-right: 0;
-  }

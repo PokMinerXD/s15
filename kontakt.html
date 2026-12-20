@@ -5,15 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Gozdni oddelek – Kontakt</title>
   <meta name="description" content="Kontaktirajte Gozdni oddelek iz Slovenj Gradca z obrazcem.">
+  <meta property="og:title" content="Gozdni oddelek – Kontakt">
+  <meta property="og:description" content="Kontaktirajte Gozdni oddelek iz Slovenj Gradca z obrazcem.">
   <link rel="stylesheet" href="slog.css">
 </head>
 <body>
+  <div class="obvestilo">Prvi izlet za nove člane brezplačen</div>
   <header class="glava">
     <div class="okvir">
-      <a class="logo" href="index.html">Gozdni oddelek</a>
       <nav class="meni">
         <a href="index.html">Home</a>
         <a href="about.html">About</a>
+      </nav>
+      <a class="logo" href="index.html">Gozdni oddelek</a>
+      <nav class="meni">
         <a href="preference.html">Preference</a>
         <a class="trenutna" href="kontakt.html">Kontakt</a>
       </nav>
@@ -26,13 +31,10 @@
       <form class="obrazec" action="mailto:info@gozdni-oddelek.si" method="post" enctype="text/plain">
         <label for="ime">Ime</label>
         <input type="text" id="ime" name="ime" required>
-
         <label for="eposta">E-pošta</label>
         <input type="email" id="eposta" name="eposta" required>
-
         <label for="sporocilo">Sporočilo</label>
         <textarea id="sporocilo" name="sporocilo" rows="5"></textarea>
-
         <button class="gumb" type="submit">Pošlji</button>
       </form>
     </div>
