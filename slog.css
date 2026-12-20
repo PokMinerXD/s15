@@ -2,8 +2,8 @@ body {
   margin: 0;
   font-family: Helvetica, Arial, sans-serif;
   line-height: 1.6;
-  color: #111;
-  background: #fff;
+  color: black;
+  background: white;
 }
 .okvir {
   max-width: 1100px;
@@ -11,7 +11,7 @@ body {
   padding: 0 20px;
 }
 .obvestilo {
-  background: #dff2dc;
+  background: #bde0c7;
   text-align: center;
   font-size: 0.8rem;
   letter-spacing: 0.05em;
@@ -19,9 +19,9 @@ body {
   padding: 10px 20px;
 }
 .glava {
-  background: #fff;
+  background: white;
   padding: 18px 0;
-  border-bottom: 1px solid #eee;
+  border-bottom: 1px solid white;
 }
 .glava .okvir {
   display: flex;
@@ -35,7 +35,7 @@ body {
   font-size: 1.8rem;
   letter-spacing: 0.05em;
   text-transform: uppercase;
-  color: #111;
+  color: black;
   text-decoration: none;
 }
 .meni {
@@ -43,14 +43,14 @@ body {
   gap: 20px;
 }
 .meni a {
-  color: #111;
+  color: black;
   text-decoration: none;
   text-transform: uppercase;
   font-size: 0.85rem;
   padding-bottom: 2px;
 }
 .meni a.trenutna {
-  border-bottom: 1px solid #111;
+  border-bottom: 1px solid black;
 }
 .junak {
   position: relative;
@@ -59,10 +59,10 @@ body {
   min-height: 380px;
 }
 .junak-levo {
-  background: #c9d8c0;
+  background: #bde0c7;
 }
 .junak-desno {
-  background: #f1f1ee;
+  background: white;
 }
 .junak h1 {
   position: absolute;
@@ -78,10 +78,10 @@ body {
   font-size: clamp(2.4rem, 9vw, 6.5rem);
   line-height: 1;
   text-transform: uppercase;
-  color: #000;
+  color: black;
 }
 .uvod {
-  background: #fdfdf2;
+  background: white;
   text-align: center;
   padding: 70px 0;
 }
@@ -109,10 +109,10 @@ body {
 }
 .gumb {
   display: inline-block;
-  background: #111;
-  color: #fff;
+  background: black;
+  color: white;
   padding: 12px 28px;
-  border: 1px solid #111;
+  border: 1px solid black;
   border-radius: 30px;
   text-decoration: none;
   text-transform: uppercase;
@@ -121,12 +121,12 @@ body {
   margin: 0 5px 10px;
 }
 .gumb:hover {
-  background: #fff;
-  color: #111;
+  background: white;
+  color: black;
 }
 .noga {
-  background: #fdfdf2;
-  border-top: 1px solid #eee;
+  background: white;
+  border-top: 1px solid white;
   padding: 24px 0;
   text-align: center;
   font-size: 0.9rem;
@@ -138,8 +138,8 @@ body {
   margin-top: 20px;
 }
 .izbira {
-  background: #fdfdf2;
-  border: 1px solid #e5e5d5;
+  background: white;
+  border: 1px solid white;
   padding: 24px;
 }
 .izbira h2 {
@@ -162,7 +162,7 @@ body {
   width: 100%;
   padding: 10px;
   margin-top: 6px;
-  border: 1px solid #aaa;
+  border: 1px solid gainsboro;
   font-family: inherit;
   font-size: 1rem;
 }
